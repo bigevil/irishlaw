@@ -2,7 +2,9 @@
 
 *Number 26 of 1956.*
 
-> **Status:** Consolidated text, as amended, showing every amendment in force on **7 December 2026**.
+> **Status:** Consolidated text, as amended, showing every amendment in force on **7 December 2026**, **plus the amendments proposed by the Irish Nationality and Citizenship (Amendment) Bill 2026** (Bill No. 122 of 2026, as initiated, presented 14 December 2026). The Bill is **not enacted**. Its amendments are marked F75–F95 and each of their notes says "not enacted".
+>
+> **Bill source:** <https://data.oireachtas.ie/ie/oireachtas/bill/2026/122/eng/initiated/b12226d.pdf>. Under s. 11(3) of the Bill, s. 4 (except s. 4(a)(i) and (ii)), s. 5 (except s. 5(a)(i) to (iv)) and ss. 6 and 7 commence by ministerial order. The rest commences on enactment.
 >
 > **Sources:**
 > - Law Reform Commission, Revised Act (<https://revisedacts.lawreform.ie/eli/1956/act/26/revised/en/html>). It is updated to 12 June 2026, and the LRC states that "as of 7 December 2026, this Act is up to date with all changes known to be in force".
@@ -16,7 +18,11 @@
 > - **Section 11A** (inserted by Health (Assisted Human Reproduction) Act 2024, s. 226) is **not in force**. s. 226 is still uncommenced as of 7 December 2026.
 > - **Section 7(1)**: see C4. The High Court ruled on it in *X. v Minister for Foreign Affairs* [2025] IEHC 214.
 > - **Section 19(2) and (3)** were declared unconstitutional in *Damache v Minister for Justice and Equality* [2021] IESC 6. The new revocation procedure is in s. 19(1A)–(1P), in force since 7 April 2025.
-> - **Collective citation:** Irish Nationality and Citizenship Acts 1956 to 2024.
+> - **Collective citation:** Irish Nationality and Citizenship Acts 1956 to 2024. Once enacted, the Bill would make this the Irish Nationality and Citizenship Acts 1956 to 2026 (Bill s. 11(2)).
+> - **Bill drafting points, applied literally:**
+>   - Bill s. 5(a)(iii) puts "two years" in place of "one year’s" in s. 15A(1)(e). The result, "a period of two years continuous residence", has no apostrophe.
+>   - Bill ss. 3(b) and 9(b) quote the text to be replaced with a stray leading space, as “ International Protection Act 2026.”. The space is ignored.
+>   - s. 15(2), which the Bill does not amend, still defines the "conditions for naturalisation" as paras. (a) to (e) of s. 15(1). That range now also covers the new paras. (ba) and (ca)–(cd).
 > - **Editorial corrections to the LRC text:** in s. 19(1E)(a)(iii), the LRC text repeats a fragment of para. (b). It has been removed to match the 2024 Act (30/2024), s. 3(b), as enacted. The heading of s. 4A uses the wording from the LRC arrangement of sections ("Service of notices or documents"). Two footnote markers pointing to the Official Journal, from the International Protection Act 2026, have been left out of ss. 6B(4)(d)(i) and 16A(1)(d)(i). The footnote reads "OJ L, 1348, 22.5.2024" (i.e. OJ L, 2024/1348). Corrections to the LRC annotations: F27 cites s. 6 of the 2004 Act, not s. 5 as in the LRC (s. 5 repeals s. 9; s. 6 substitutes s. 10, as the eISB Legislation Directory confirms). F59 cites s. 8(c) rather than s. 8, and F58's date is given as 7.04.2025, following the eISB Legislation Directory.
 
 AN ACT TO MAKE PROVISION FOR THE ACQUISITION AND LOSS OF IRISH NATIONALITY AND CITIZENSHIP. [17th July, 1956.]
@@ -41,6 +47,10 @@ BE IT ENACTED BY THE OIREACHTAS AS FOLLOWS:—
 
 <sup>F1</sup>["Act of 2004" means the Immigration Act 2004;]
 
+<sup>F76</sup>[“Act of 2015” means the International Protection Act 2015;]
+
+<sup>F76</sup>[“Act of 2026” means the International Protection Act 2026;]
+
 <sup>F2</sup>[…]
 
 <sup>F3</sup>["citizenship ceremony" means a ceremony held—
@@ -56,6 +66,8 @@ at which an applicant makes the declaration and gives the undertaking referred t
 “consular office” includes a consulate-general, consulate or vice-consulate, whether in charge of a career or honorary consular officer;
 
 “diplomatic officer” means an ambassador extraordinary and plenipotentiary, envoy extraordinary and minister plenipotentiary, chargé d'affaires, counsellor or secretary of embassy or legation, or attaché;
+
+<sup>F76</sup>[“displaced persons” has the same meaning as it has in the Temporary Protection Directive;]
 
 <sup>F1</sup>["EEA state" means a state, other than a Member State, that is a contracting party to the EEA Agreement;]
 
@@ -87,7 +99,13 @@ at which an applicant makes the declaration and gives the undertaking referred t
 
 “prescribed” means prescribed by regulations made by the Minister;
 
-“public service” when used in relation to the employment of a person, refers to employment in the service of the Government, whether or not in the civil service, or in the service of any public corporation or authority maintained wholly or partly out of public funds or in respect of which a Minister of State is responsible.
+“public service” when used in relation to the employment of a person, refers to employment in the service of the Government, whether or not in the civil service, or in the service of any public corporation or authority maintained wholly or partly out of public funds or in respect of which a Minister of State is <sup>F75</sup>[responsible;]
+
+<sup>F76</sup>[“Regulations of 2015” means the European Communities (Free Movement of Persons) Regulations 2015 (S.I. No. 548 of 2015);]
+
+<sup>F76</sup>[“temporary protection” means a procedure of exceptional character to provide, in the event of a mass influx or imminent mass influx of displaced persons from third countries who are unable to return to their country of origin, immediate and temporary protection to such persons, in particular if there is also a risk that the asylum system will be unable to process this influx without adverse effects for its efficient operation, in the interests of the persons concerned and other persons requesting protection, in accordance with Article 2(a) of the Temporary Protection Directive;]
+
+<sup>F76</sup>[“Temporary Protection Directive” means Council Directive 2001/55/EC of 20 July 2001 on minimum standards for giving temporary protection in the event of a mass influx of displaced persons and on measures promoting a balance of efforts between Member States in receiving such persons and bearing the consequences thereof and any other Directive amending or replacing it.]
 
 <sup>F1</sup>[(1A) In this Act—
 
@@ -116,6 +134,10 @@ at which an applicant makes the declaration and gives the undertaking referred t
 > **F7** Inserted (30.11.2002) by *Irish Nationality and Citizenship Act 2001* (15/2001), s. 2(c), S.I. No. 128 of 2002.
 >
 > **F8** Inserted (2.12.1999) by *Irish Nationality and Citizenship Act 2001* (15/2001), s. 2(d), commenced as per s. 9(3).
+>
+> **F75** Substituted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 2(a), not enacted as of 14 December 2026; to commence on enactment.
+>
+> **F76** Inserted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 2(b), not enacted as of 14 December 2026; to commence on enactment. The Bill’s definition of “Temporary Protection Directive” carries a footnote reference: OJ No. L 212, 7.8.2001, p. 12.
 >
 > **Modifications (not altering text):**
 >
@@ -371,7 +393,7 @@ unless the contrary is proved.
 
 &emsp;&emsp;(*b*) it is in accordance with a permission given to a person under section 4 of the Act of 2004 for the purpose of enabling him or her to engage in a course of education or study in the <sup>F18</sup>[State,]
 
-&emsp;&emsp;(*c*) it consists of a period during which a person (other than a person who was, during that period, a national of a Member State, an EEA state or the Swiss Confederation) referred to in <sup>F19</sup>[subsection (1) of section 16 of the International Protection Act 2015] is entitled to remain in the State in accordance only with the said <sup>F18</sup>[subsection, or]
+&emsp;&emsp;(*c*) it consists of a period during which a person (other than a person who was, during that period, a national of a Member State, an EEA state or the Swiss Confederation) referred to in <sup>F19</sup>[subsection (1) of section 16 of the International Protection Act 2015] is entitled to remain in the State in accordance only with the said <sup>F18</sup>[<sup>F77</sup>[subsection,]]
 
 &emsp;&emsp;<sup>F20</sup>[(*d*) it consists of a period during which a person is—
 
@@ -381,7 +403,29 @@ unless the contrary is proved.
 
 &emsp;&emsp;&emsp;&emsp;(iii) the subject of a decision to withdraw international protection status in accordance with section 214 (1) or (2) of the International Protection Act 2026 that has taken effect in accordance with section 215 (3) of that Act, which period shall end on the commencement by the person of a period of residence to which this subsection does not apply, or
 
-&emsp;&emsp;&emsp;&emsp;(iv) entitled to remain in the State pursuant to a permission referred to in paragraph (e) of section 236 (1) of the International Protection Act 2026.]
+&emsp;&emsp;&emsp;&emsp;(iv) entitled to remain in the State pursuant to a permission referred to in paragraph (e) of section 236 (1) of the <sup>F78</sup>[International Protection Act 2026,]]
+
+&emsp;&emsp;<sup>F79</sup>[(*e*) it consists of a period during which a displaced person who—
+
+&emsp;&emsp;&emsp;&emsp;(i) following a Council Decision under Article 5 of the Temporary Protection Directive, has been given permission by the Government or the Minister to enter and remain in the State for temporary protection as part of a specific group of such displaced persons, enters and remains in the State in accordance with that permission, or
+
+&emsp;&emsp;&emsp;&emsp;(ii) has been given a permission to reside in the State under section 60(6) of the Act of 2015 or section 237(8) of the Act of 2026, resides in the State during the period of validity of the permission,
+
+&emsp;&emsp;(*f*) it consists of a period during which a person—
+
+&emsp;&emsp;&emsp;&emsp;(i) having made an application under the Regulations of 2015, resides in the State, where the decision of the Minister is to refuse the application and where—
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;(I) the person does not seek a review of the decision under Regulation 25 of those Regulations, or
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;(II) a review under that Regulation is carried out and the decision is confirmed,
+
+&emsp;&emsp;&emsp;&emsp;(ii) having sought a review of a decision under Regulation 25 of the Regulations of 2015, resides in the State during the course of the review, where the decision the subject of the review is confirmed, or
+
+&emsp;&emsp;&emsp;&emsp;(iii) resides in the State on the basis of a right, entitlement or status referred to in Regulation 27(1) of the Regulations of 2015 where the Minister, having decided in accordance with that Regulation that in respect of the period concerned, the right, entitlement or status is being claimed or has been obtained on the basis of fraud or abuse of rights, revokes, refuses to make or refuses to grant the right, entitlement or status in respect of that period,
+
+&emsp;&emsp;&emsp;&emsp;or
+
+&emsp;&emsp;(*g*) it consists of a period of residence by a person on the basis of such permission of a temporary nature or limited duration as may be prescribed by the Minister.]
 
 (5) A period of residence in Northern Ireland shall not be reckonable for the purposes of calculating a period of residence under *section 6A*—
 
@@ -406,6 +450,12 @@ unless the contrary is proved.
 > **F19** Substituted (31.07.2023) by *Courts and Civil Law (Miscellaneous Provisions) Act 2023* (18/2023), s. 4, S.I. No. 389 of 2023.
 >
 > **F20** Inserted (12.06.2026) by *International Protection Act 2026* (9/2026), ss. 295(a)(iii), S.I. No. 244 of 2026.
+>
+> **F77** Substituted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 3(a), not enacted as of 14 December 2026; to commence on enactment.
+>
+> **F78** Substituted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 3(b), not enacted as of 14 December 2026; to commence on enactment.
+>
+> **F79** Inserted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 3(c), not enacted as of 14 December 2026; to commence on enactment.
 
 ### Section 7. Citizenship by descent
 
@@ -543,7 +593,17 @@ shall be deemed to have been born in the island of Ireland for the purposes of t
 
 &emsp;&emsp;(*b*) is of good character;
 
-&emsp;&emsp;(*c*) has had a period of one year's continuous residence in the State immediately before the date of the application and, during the eight years immediately preceding that period, has had a total residence in the State amounting to four years;
+&emsp;&emsp;<sup>F80</sup>[(*ba*) has a satisfactory immigration history;]
+
+&emsp;&emsp;<sup>F81</sup>[(*c*) has had a period of two years' continuous residence in the State immediately before the date of the application and, during the ten years immediately preceding that period, has had a total residence in the State amounting to six years;]
+
+&emsp;&emsp;<sup>F82</sup>[(*ca*) has sufficient resources available to himself or herself such that he or she is not, and is unlikely to become, an unreasonable burden on the social assistance system of the State;]
+
+&emsp;&emsp;<sup>F82</sup>[(*cb*) does not owe a debt to any Minister of the Government or have any fines (within the meaning of the Fines (Payment and Recovery) Act 2014) outstanding;]
+
+&emsp;&emsp;<sup>F82</sup>[(*cc*) has adequate proficiency in the Irish language or the English language;]
+
+&emsp;&emsp;<sup>F82</sup>[(*cd*) has demonstrated knowledge and understanding of the State, its institutions, its democratic values and the rights and duties of citizens to the prescribed standard;]
 
 &emsp;&emsp;(*d*) intends in good faith to continue to reside in the State after naturalisation; and
 
@@ -567,6 +627,56 @@ shall be deemed to have been born in the island of Ireland for the purposes of t
 
 where the Minister is of the opinion that, having regard to the number of applications of which he is in receipt, it is appropriate to do so in the interests of ensuring that such applications are dealt with in an efficient manner.]
 
+<sup>F83</sup>[(1C) Without prejudice to the absolute discretion of the Minister under *subsection (1)*, the Minister may, when considering if the applicant satisfies the condition at *paragraph (ca)* of that subsection, have regard to:
+
+&emsp;&emsp;(*a*) whether the applicant is in receipt of not less than such minimum level of income as may be prescribed;
+
+&emsp;&emsp;(*b*) whether the applicant—
+
+&emsp;&emsp;&emsp;&emsp;(i) is in receipt of such social welfare payment as may be prescribed or such housing support as may be prescribed, or
+
+&emsp;&emsp;&emsp;&emsp;(ii) was in receipt of such a payment or such support in the period of 2 years immediately preceding the application,
+
+&emsp;&emsp;and, where *subparagraph (ii)* applies, whether the Minister is satisfied that the period for which the payment or support was so received does not exceed a period of 6 months.
+
+(1D) The Minister may, in his or her absolute discretion, waive the conditions at *paragraphs (ca), (cb), (cc)* and *(cd)* of *subsection (1)* or any of them if satisfied that it is appropriate to do so having regard to the particular circumstances of the applicant and such circumstances as the Minister may prescribe.
+
+(1E) In so far as regulations under *subsection (1C)(b)* relate to social welfare payments—
+
+&emsp;&emsp;(*a*) the following may be prescribed:
+
+&emsp;&emsp;&emsp;&emsp;(i) a payment or class or classes of payments under the Social Welfare Consolidation Act 2005;
+
+&emsp;&emsp;&emsp;&emsp;(ii) a payment or class or classes of payments under schemes administered by the Minister for Social Protection,
+
+&emsp;&emsp;and
+
+&emsp;&emsp;(*b*) the Minister shall, before making such regulations, consult with the Minister for Social Protection.
+
+(1F) In so far as regulations under *subsection (1C)(b)* relate to housing supports—
+
+&emsp;&emsp;(*a*) any housing supports, including social housing supports, accommodation, lodgings or assistance or class or classes of such supports, accommodation, lodgings or assistance—
+
+&emsp;&emsp;&emsp;&emsp;(i) provided for by or under any enactment,
+
+&emsp;&emsp;&emsp;&emsp;(ii) provided for by or under any scheme administered by a Minister of the Government, or
+
+&emsp;&emsp;&emsp;&emsp;(iii) financed wholly or partly by means of money provided, or loans made or guaranteed, by a Minister of the Government,
+
+&emsp;&emsp;may be prescribed,
+
+&emsp;&emsp;and
+
+&emsp;&emsp;(*b*) the Minister shall, before making such regulations, consult with the Minister for Housing, Local Government and Heritage and such other Minister of the Government as he or she considers appropriate having regard to the functions of that other Minister of the Government.
+
+(1G) Regulations under *subsections (1C)* and *(1D)* may—
+
+&emsp;&emsp;(*a*) make different provision in respect of different classes of applicant,
+
+&emsp;&emsp;(*b*) provide for exemptions from any of the requirements of the regulations for a specified class or classes of applicant, and
+
+&emsp;&emsp;(*c*) contain such incidental, supplementary and consequential provisions as appear to the Minister to be necessary and appropriate for the purposes of the regulations.]
+
 (2) The conditions specified in *paragraphs (a) to (e)* of <sup>F34</sup>[*subsection (1)* and *paragraphs (a)* to *(d)* of *section 15B(1)*] are referred to in this Act as conditions for naturalisation.]
 
 <sup>F36</sup>[(3) <sup>F37</sup>[…]]
@@ -587,6 +697,14 @@ where the Minister is of the opinion that, having regard to the number of applic
 >
 > **F38** Inserted (2.08.2011) by *Civil Law (Miscellaneous Provisions) Act 2011* (23/2011), s. 33(b)(ii), commenced on enactment.
 >
+> **F80** Inserted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 4(a)(i), not enacted as of 14 December 2026; to commence on enactment.
+>
+> **F81** Substituted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 4(a)(ii), not enacted as of 14 December 2026; to commence on enactment.
+>
+> **F82** Inserted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 4(a)(iii)–(vi), not enacted as of 14 December 2026; to commence by order under s. 11(3).
+>
+> **F83** Inserted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 4(b), not enacted as of 14 December 2026; to commence by order under s. 11(3).
+>
 > **Editorial notes:**
 >
 > **E21** Previous affecting provision: subs. (1)(e) substituted (2.08.2011) by *Civil Law (Miscellaneous Provisions) Act 2011* (23/2011), s. 33(b)(i), commenced on enactment; substituted (31.07.2023) as per F-note above.
@@ -601,17 +719,23 @@ where the Minister is of the opinion that, having regard to the number of applic
 
 &emsp;&emsp;(*b*) is of good character,
 
+&emsp;&emsp;<sup>F84</sup>[(*ba*) has a satisfactory immigration history,]
+
 &emsp;&emsp;(*c*) and that citizen—
 
-&emsp;&emsp;&emsp;&emsp;(i) are married to each other, have been married to each other for a period of not less than 3 years, and are living together, as attested to by affidavit submitted by the citizen to the Minister in the prescribed form, or
+&emsp;&emsp;&emsp;&emsp;(i) are married to each other, have been married to each other for a period of not less than <sup>F85</sup>[5 years], and are living together, as attested to by affidavit submitted by the citizen to the Minister in the prescribed form, or
 
-&emsp;&emsp;&emsp;&emsp;(ii) are civil partners of each other, have been civil partners of each other for a period of not less than 3 years, and are living together, as attested to by affidavit submitted by the citizen to the Minister in the prescribed form,
+&emsp;&emsp;&emsp;&emsp;(ii) are civil partners of each other, have been civil partners of each other for a period of not less than <sup>F85</sup>[5 years], and are living together, as attested to by affidavit submitted by the citizen to the Minister in the prescribed form,
 
 &emsp;&emsp;(*d*) is, in the case of a spouse, in a marriage recognised under the laws of the State as subsisting,
 
-&emsp;&emsp;(*e*) had, immediately before the date of the application, a period of one year’s continuous residence in the island of Ireland,
+&emsp;&emsp;(*e*) had, immediately before the date of the application, a period of <sup>F85</sup>[two years] continuous residence in the island of Ireland,
 
-&emsp;&emsp;(*f*) had, during the 4 years immediately preceding that period, a total residence in the island of Ireland amounting to 2 years,
+&emsp;&emsp;<sup>F85</sup>[(*f*) had, during the 5 years immediately preceding that period, a total residence in the island of Ireland amounting to 3 years,]
+
+&emsp;&emsp;<sup>F86</sup>[(*fa*) has adequate proficiency in the Irish language or the English language,
+
+&emsp;&emsp;(*fb*) has demonstrated knowledge and understanding of the State, its institutions, its democratic values and the rights and duties of citizens to the prescribed standard,]
 
 &emsp;&emsp;(*g*) intends in good faith to continue to reside in the island of Ireland after naturalisation, and
 
@@ -636,6 +760,8 @@ where the Minister is of the opinion that, having regard to the number of applic
 where the Minister is of the opinion that, having regard to the number of applications of which he or she is in receipt, it is appropriate to do so in the interests of ensuring that such applications are dealt with in an efficient manner.]
 
 (2) The Minister may, in his or her absolute discretion, waive the conditions at *paragraph (c), (e), (f) or (g)* of *subsection (1)* or any of them if satisfied that the applicant would suffer serious consequences in respect of his or her bodily integrity or liberty if not granted Irish citizenship.
+
+<sup>F87</sup>[(2A) The Minister may, in his or her absolute discretion, waive the conditions at *paragraphs (fa) and (fb)* of *subsection (1)* or either of them if satisfied that it is appropriate to do so having regard to the particular circumstances of the applicant and such circumstances as the Minister may prescribe.]
 
 (3) *Paragraph (g)* of *subsection (1)* shall not apply to an applicant for a certificate of naturalisation to whom *subsection (4)* applies.
 
@@ -665,11 +791,83 @@ where the Minister is of the opinion that, having regard to the number of applic
 >
 > **F42** Inserted (31.07.2023) by *Courts and Civil Law (Miscellaneous Provisions) Act 2023* (18/2023), s. 7(b), S.I. No. 389 of 2023.
 >
+> **F84** Inserted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 5(a)(i), not enacted as of 14 December 2026; to commence on enactment.
+>
+> **F85** Substituted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 5(a)(ii)–(iv), not enacted as of 14 December 2026; to commence on enactment.
+>
+> **F86** Inserted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 5(a)(v), (vi), not enacted as of 14 December 2026; to commence by order under s. 11(3).
+>
+> **F87** Inserted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 5(b), not enacted as of 14 December 2026; to commence by order under s. 11(3).
+>
 > **Editorial notes:**
 >
 > **E23** The section title is taken from the amending section in absence of one included in the amendment.
 >
 > **E24** Previous affecting provision: subss. (3), (4) inserted (1.01.2005) by *Irish Nationality and Citizenship Act 2004* (38/2004), s. 9, S.I. No. 873 of 2004; section substituted as per F-note above.
+
+### Section 15AA. Regulations (sections 15(1)(cc) and 15A(1)(fa))
+
+<sup>F88</sup>[**15AA.**—(1) The Minister may, for the purposes of *paragraph (cc)* of *section 15(1)* and *paragraph (fa)* of *section 15A(1)* (in this section referred to as the ‘relevant paragraphs’), prescribe the following:
+
+&emsp;&emsp;(*a*) the standards of proficiency in the Irish language and the English language necessary for compliance with the relevant paragraphs;
+
+&emsp;&emsp;(*b*) the criteria to apply to a consideration of whether the relevant paragraphs have been complied with;
+
+&emsp;&emsp;(*c*) the means by which compliance with the condition specified in the relevant paragraphs may be demonstrated;
+
+&emsp;&emsp;(*d*) without prejudice to the generality of *paragraph (c)*, the educational qualifications or training, or class or classes of such qualifications or training, that the Minister considers may be recognised as evidence of compliance with the relevant paragraphs.
+
+(2) Before making regulations under *subsection (1)*, the Minister—
+
+&emsp;&emsp;(*a*) shall consult with such other Minister of the Government as he or she considers appropriate having regard to the functions of that other Minister of the Government, and
+
+&emsp;&emsp;(*b*) may consult with any other person the Minister considers appropriate.
+
+(3) Regulations under *subsection (1)* may—
+
+&emsp;&emsp;(*a*) make different provision in respect of different classes of applicant,
+
+&emsp;&emsp;(*b*) without prejudice to the generality of *paragraph (a)*, make different provision in respect of applicants whose primary language is Irish Sign Language (within the meaning of the Irish Sign Language Act 2017) or another sign language,
+
+&emsp;&emsp;(*c*) provide for exemptions from any of the requirements of the regulations for a specified class or classes of applicant, and
+
+&emsp;&emsp;(*d*) contain such incidental, supplementary and consequential provisions as appear to the Minister to be necessary and appropriate for the purposes of the regulations.]
+
+> **Amendments:**
+>
+> **F88** Inserted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 6, not enacted as of 14 December 2026; to commence by order under s. 11(3).
+
+### Section 15AB. Regulations (sections 15(1)(cd) and 15A(1)(fb))
+
+<sup>F89</sup>[**15AB.**—(1) The Minister may, for the purposes of *paragraph (cd)* of *section 15(1)* and *paragraph (fb)* of *section 15A(1)* (in this subsection referred to as the ‘relevant paragraphs’), prescribe the following:
+
+&emsp;&emsp;(*a*) the general nature of the information regarding the State, its institutions, its democratic values and the rights and duties of citizens that is relevant for the purposes of the relevant paragraphs;
+
+&emsp;&emsp;(*b*) the standard of knowledge and understanding necessary for compliance with the relevant paragraphs;
+
+&emsp;&emsp;(*c*) the criteria to apply to a consideration of whether the relevant paragraphs have been complied with;
+
+&emsp;&emsp;(*d*) the means by which compliance with the condition specified in the relevant paragraphs may be demonstrated;
+
+&emsp;&emsp;(*e*) without prejudice to the generality of *paragraph (d)*, the educational qualifications or training, or class or classes of such qualifications or training, that the Minister considers may be recognised as evidence of compliance with the relevant paragraphs.
+
+(2) Before making regulations under *subsection (1)*, the Minister—
+
+&emsp;&emsp;(*a*) shall consult with such other Minister of the Government as he or she considers appropriate having regard to the functions of that other Minister of the Government, and
+
+&emsp;&emsp;(*b*) may consult with any other person the Minister considers appropriate.
+
+(3) Regulations under *subsection (1)* may—
+
+&emsp;&emsp;(*a*) make different provision in respect of different classes of applicant,
+
+&emsp;&emsp;(*b*) provide for exemptions from any of the requirements of the regulations for a specified class or classes of applicant, and
+
+&emsp;&emsp;(*c*) contain such incidental, supplementary and consequential provisions as appear to the Minister to be necessary and appropriate for the purposes of the regulations.]
+
+> **Amendments:**
+>
+> **F89** Inserted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 7, not enacted as of 14 December 2026; to commence by order under s. 11(3).
 
 ### Section 15B. Naturalisation of minors born in State
 
@@ -707,7 +905,7 @@ murder, manslaughter, rape, rape under section 4 of the Criminal Law (Rape) (Ame
 
 ### Section 15C. Calculation of continuous residence for purposes of sections 15, 15A and 15B
 
-<sup>F44</sup>[**15C.**—(1) When calculating a period of one year’s continuous residence in the State for the purposes of *section 15* or *15B*, the periods specified in *subsection (3)* during which—
+<sup>F44</sup>[**15C.**—(1) When calculating a period of <sup>F90</sup>[two years’ continuous residence in the State for the purposes of *section 15* or a period of one year’s continuous residence in the State for the purposes of *section 15B*], the periods specified in *subsection (3)* during which—
 
 &emsp;&emsp;(a) an applicant for a certificate of naturalisation under *section 15*, or
 
@@ -715,7 +913,7 @@ murder, manslaughter, rape, rape under section 4 of the Criminal Law (Rape) (Ame
 
 was not present in the State shall be reckoned as a period of residence in the State.
 
-(2) When calculating a period of one year’s continuous residence in the island of Ireland for the purposes of *section 15A*, the periods specified in *subsection (3)* during which an applicant for a certificate of naturalisation under that section was not present in the island of Ireland shall, subject to *subsection (4)*, be reckoned as a period of residence in the island of Ireland.
+(2) When calculating a period of <sup>F90</sup>[two years’ continuous residence] in the island of Ireland for the purposes of *section 15A*, the periods specified in *subsection (3)* during which an applicant for a certificate of naturalisation under that section was not present in the island of Ireland shall, subject to *subsection (4)*, be reckoned as a period of residence in the island of Ireland.
 
 (3) The following periods are specified for the purposes of *subsections (1)* and *(2)*:
 
@@ -764,6 +962,8 @@ was not present in the State shall be reckoned as a period of residence in the S
 > **Amendments:**
 >
 > **F44** Inserted (31.07.2023) by *Courts and Civil Law (Miscellaneous Provisions) Act 2023* (18/2023), s. 8, S.I. No. 389 of 2023.
+>
+> **F90** Substituted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 8(a), (b), not enacted as of 14 December 2026; to commence on enactment.
 
 ### Section 15D. Saver for certificates of naturalisation
 
@@ -835,7 +1035,7 @@ and, by that date, the application has not been determined under *section 15* or
 
 &emsp;&emsp;(*b*) it is in accordance with a permission given to a person under section 4 of the Act of 2004 for the purpose of enabling him or her to engage in a course of education or study in the <sup>F53</sup>[State,]
 
-&emsp;&emsp;(*c*) it consists of a period during which a person (other than a person who was, during that period, a national of a Member State, an EEA state or the Swiss Confederation) referred to in <sup>F54</sup>[subsection (1) of section 16 of the International Protection Act 2015] is entitled to remain in the State in accordance only with the said <sup>F53</sup>[subsection, or]]
+&emsp;&emsp;(*c*) it consists of a period during which a person (other than a person who was, during that period, a national of a Member State, an EEA state or the Swiss Confederation) referred to in <sup>F54</sup>[subsection (1) of section 16 of the International Protection Act 2015] is entitled to remain in the State in accordance only with the said <sup>F53</sup>[<sup>F91</sup>[subsection,]]]
 
 &emsp;&emsp;<sup>F55</sup>[(*d*) it consists of a period during which a person is—
 
@@ -845,7 +1045,29 @@ and, by that date, the application has not been determined under *section 15* or
 
 &emsp;&emsp;&emsp;&emsp;(iii) the subject of a decision to withdraw international protection status in accordance with section 214(1) or (2) of the International Protection Act 2026 that has taken effect in accordance with section 215(3) of that Act, which period shall end on the commencement by the person of a period of residence to which this subsection does not apply, or
 
-&emsp;&emsp;&emsp;&emsp;(iv) entitled to remain in the State pursuant to a permission referred to in paragraph (e) of section 236(1) of the International Protection Act 2026.]
+&emsp;&emsp;&emsp;&emsp;(iv) entitled to remain in the State pursuant to a permission referred to in paragraph (e) of section 236(1) of the <sup>F92</sup>[International Protection Act 2026,]]
+
+&emsp;&emsp;<sup>F93</sup>[(*e*) it consists of a period during which a displaced person who—
+
+&emsp;&emsp;&emsp;&emsp;(i) following a Council Decision under Article 5 of the Temporary Protection Directive, has been given permission by the Government or the Minister to enter and remain in the State for temporary protection as part of a specific group of such displaced persons, enters and remains in the State in accordance with that permission, or
+
+&emsp;&emsp;&emsp;&emsp;(ii) has been given a permission to reside in the State under section 60(6) of the Act of 2015 or section 237(8) of the Act of 2026, resides in the State during the period of validity of the permission,
+
+&emsp;&emsp;(*f*) it consists of a period during which a person—
+
+&emsp;&emsp;&emsp;&emsp;(i) having made an application under the Regulations of 2015, resides in the State, where the decision of the Minister is to refuse the application and where—
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;(I) the person does not seek a review of the decision under Regulation 25 of those Regulations, or
+
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;(II) a review under that Regulation is carried out and the decision is confirmed,
+
+&emsp;&emsp;&emsp;&emsp;(ii) having sought a review of a decision under Regulation 25 of the Regulations of 2015, resides in the State during the course of the review, where the decision the subject of the review is confirmed, or
+
+&emsp;&emsp;&emsp;&emsp;(iii) resides in the State on the basis of a right, entitlement or status referred to in Regulation 27(1) of the Regulations of 2015 where the Minister, having decided in accordance with that Regulation that in respect of the period concerned, the right, entitlement or status is being claimed or has been obtained on the basis of fraud or abuse of rights, revokes, refuses to make or refuses to grant the right, entitlement or status in respect of that period,
+
+&emsp;&emsp;&emsp;&emsp;or
+
+&emsp;&emsp;(*g*) it consists of a period of residence by a person on the basis of such permission of a temporary nature or limited duration as may be prescribed by the Minister.]
 
 (2) This section does not apply to a person to whom the provisions of the Aliens Act, 1935, do not apply by virtue of an order made under section 10 of that Act.
 
@@ -866,6 +1088,12 @@ and, by that date, the application has not been determined under *section 15* or
 > **F55** Inserted (12.06.2026) by *International Protection Act 2026* (9/2026), s. 295(b)(iii), S.I. No. 244 of 2026.
 >
 > **F56** Inserted (13.12.2017) by *Diplomatic Relations (Miscellaneous Provisions) Act 2017* (33/2017), s. 9(d), commenced on enactment.
+>
+> **F91** Substituted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 9(a), not enacted as of 14 December 2026; to commence on enactment.
+>
+> **F92** Substituted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 9(b), not enacted as of 14 December 2026; to commence on enactment.
+>
+> **F93** Inserted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 9(c), not enacted as of 14 December 2026; to commence on enactment.
 >
 > **Editorial notes:**
 >
@@ -908,6 +1136,8 @@ and, by that date, the application has not been determined under *section 15* or
 &emsp;&emsp;(*a*) that the issue of the certificate was procured by fraud, misrepresentation whether innocent or fraudulent, or concealment of material facts or circumstances, or
 
 &emsp;&emsp;(*b*) that the person to whom it was granted has, by any overt act, shown himself to have failed in his duty of fidelity to the nation and loyalty to the State, or
+
+&emsp;&emsp;<sup>F94</sup>[(*ba*) that the person to whom it was granted poses, by reason of his or her conduct, a threat to national security or other essential interest of the State, or]
 
 &emsp;&emsp;(*c*) that (except in the case of a certificate of naturalisation which is issued to a person of Irish descent or associations) the person to whom it is granted has been ordinarily <sup>F59</sup>[resident outside the State or, in the case of an application for a certificate of naturalisation granted under *section 15A*, resident outside the island of Ireland] (otherwise than in the public service) for a continuous period of seven years and without reasonable excuse has not during that period registered annually in the prescribed manner his name and a declaration of his intention to retain Irish citizenship with an Irish diplomatic mission or consular office or with the Minister, or
 
@@ -1011,7 +1241,7 @@ and, by that date, the application has not been determined under *section 15* or
 
 (1O) *Subsections (1B)(a)(ii), (1E)(a)(ii)* and *(1M)(a)(i)(II)* shall not apply where the Minister or the Committee of Inquiry, as the case may be, considers that specifying the reasons for the decision would be contrary to the interests of national security.
 
-(1P) The Minister may, in consultation with the chairperson of the Committee of Inquiry and having regard to the need to observe fair procedures, prescribe procedures for and in relation to an inquiry under this section, including the circumstances in which oral hearings may be held.]
+(1P) The Minister may, <sup>F95</sup>[…] having regard to the need to observe fair procedures, prescribe procedures for and in relation to an inquiry under this section, including the circumstances in which oral hearings may be held.]
 
 (2) <sup>F61</sup>[…]
 
@@ -1032,6 +1262,10 @@ and, by that date, the application has not been determined under *section 15* or
 > **F60** Substituted (2.08.2011) by *Civil Law (Miscellaneous Provisions) Act 2011* (23/2011), s. 33(f), commenced on enactment.
 >
 > **F61** Declared unconstitutional (10.02.2021) by *Damache v The Minister for Justice and Equality, Ireland and the Attorney General* [2021] IESC 6 (Dunne J).
+>
+> **F94** Inserted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 10(a), not enacted as of 14 December 2026; to commence on enactment.
+>
+> **F95** Deleted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 10(b), not enacted as of 14 December 2026; to commence on enactment.
 
 ### Section 20. Acquisition of citizenship by person who is married or a civil partner
 
