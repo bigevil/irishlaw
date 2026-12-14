@@ -10,14 +10,14 @@
 >
 > **Original text:** the enacted text is at <https://www.irishstatutebook.ie/eli/1956/act/26/enacted/en/html>. It is also in this repository's git history (commit `2e2778b`).
 >
-> **Notation:** <sup>F*n*</sup>[…] marks text that was inserted or substituted by a later enactment. A bare […] marks text that was deleted or repealed. Each section ends with an annotation note for its amendments. The note follows the LRC's F/C/E numbering. Notes that only record regulations made under a section are left out.
+> **Notation:** <sup>F*n*</sup>[…] marks text that was inserted or substituted by a later enactment. A bare […] marks text that was deleted or repealed. Each section ends with an annotation note for its amendments. The note follows the LRC's F/C/E numbering. Notes that only record regulations made under a section are left out. Notes recording earlier amendments that were later superseded ("previous affecting provision") are kept.
 >
 > **Points to note:**
 > - **Section 11A** (inserted by Health (Assisted Human Reproduction) Act 2024, s. 226) is **not in force**. s. 226 is still uncommenced as of 7 December 2026.
 > - **Section 7(1)**: see C4. The High Court ruled on it in *X. v Minister for Foreign Affairs* [2025] IEHC 214.
 > - **Section 19(2) and (3)** were declared unconstitutional in *Damache v Minister for Justice and Equality* [2021] IESC 6. The new revocation procedure is in s. 19(1A)–(1P), in force since 7 April 2025.
 > - **Collective citation:** Irish Nationality and Citizenship Acts 1956 to 2024.
-> - **Editorial corrections to the LRC text:** in s. 19(1E)(a)(iii), the LRC text repeats a fragment of para. (b). It has been removed to match the 2024 Act (30/2024), s. 3(b), as enacted. The heading of s. 4A uses the wording from the LRC arrangement of sections ("Service of notices or documents"). Two footnote markers pointing to the Official Journal, from the International Protection Act 2026, have been left out of ss. 6B(4)(d)(i) and 16A(1)(d)(i). The footnote cites OJ L, 2024/1348, 22.5.2024.
+> - **Editorial corrections to the LRC text:** in s. 19(1E)(a)(iii), the LRC text repeats a fragment of para. (b). It has been removed to match the 2024 Act (30/2024), s. 3(b), as enacted. The heading of s. 4A uses the wording from the LRC arrangement of sections ("Service of notices or documents"). Two footnote markers pointing to the Official Journal, from the International Protection Act 2026, have been left out of ss. 6B(4)(d)(i) and 16A(1)(d)(i). The footnote reads "OJ L, 1348, 22.5.2024" (i.e. OJ L, 2024/1348). Corrections to the LRC annotations: F27 cites s. 6 of the 2004 Act, not s. 5 as in the LRC (s. 5 repeals s. 9; s. 6 substitutes s. 10, as the eISB Legislation Directory confirms). F59 cites s. 8(c) rather than s. 8, and F58's date is given as 7.04.2025, following the eISB Legislation Directory.
 
 AN ACT TO MAKE PROVISION FOR THE ACQUISITION AND LOSS OF IRISH NATIONALITY AND CITIZENSHIP. [17th July, 1956.]
 
@@ -448,6 +448,10 @@ shall be deemed to have been born in the island of Ireland for the purposes of t
 > **Modifications (not altering text):**
 >
 > **C4** Subs. (1) declared unconstitutional (11.04.2025) by *X. v Minister for Foreign Affairs and Others, Z. [Suing by his Mother and Next Friend Y.] v Minister for Foreign Affairs and Others* [2025] IEHC 214, para. 233 (Siobhán Phelan J).
+>
+> **Editorial notes:**
+>
+> **E19** Previous affecting provision: subs. (2) amended (1.07.1986) by *Irish Nationality and Citizenship Act 1986* (23/1986), s. 2, commenced on enactment; section substituted as per F-note above.
 
 ### Section 8. Acquisition of citizenship on marriage
 
@@ -456,6 +460,10 @@ shall be deemed to have been born in the island of Ireland for the purposes of t
 > **Amendments:**
 >
 > **F25** Repealed (30.11.2002) by *Irish Nationality and Citizenship Act 2001* (15/2001), s. 4(1), S.I. No. 128 of 2002, subject to transitional provision in subs. (2).
+>
+> **Editorial notes:**
+>
+> **E20** Previous affecting provision: section substituted (1.07.1986) by *Irish Nationality and Citizenship Act 1986* (23/1986), s. 3, commenced on enactment.
 
 ### Section 9. Citizenship of posthumous children
 
@@ -471,7 +479,7 @@ shall be deemed to have been born in the island of Ireland for the purposes of t
 
 > **Amendments:**
 >
-> **F27** Substituted (1.01.2005) by *Irish Nationality and Citizenship Act 2004* (38/2004), s. 5, S.I. No. 873 of 2004.
+> **F27** Substituted (1.01.2005) by *Irish Nationality and Citizenship Act 2004* (38/2004), s. 6, S.I. No. 873 of 2004.
 
 ### Section 11. Citizenship of adopted children
 
@@ -578,6 +586,12 @@ where the Minister is of the opinion that, having regard to the number of applic
 > **F37** Deleted (31.07.2023) by *Courts and Civil Law (Miscellaneous Provisions) Act 2023* (18/2023), s. 6(d), S.I. No. 389 of 2023.
 >
 > **F38** Inserted (2.08.2011) by *Civil Law (Miscellaneous Provisions) Act 2011* (23/2011), s. 33(b)(ii), commenced on enactment.
+>
+> **Editorial notes:**
+>
+> **E21** Previous affecting provision: subs. (1)(e) substituted (2.08.2011) by *Civil Law (Miscellaneous Provisions) Act 2011* (23/2011), s. 33(b)(i), commenced on enactment; substituted (31.07.2023) as per F-note above.
+>
+> **E22** Previous affecting provision: subs. (1)(a) substituted (1.01.2005) by *Irish Nationality and Citizenship Act 2004* (38/2004), s. 8(a), S.I. No. 873 of 2004; substituted (31.07.2023) as per F-note above.
 
 ### Section 15A. Naturalisation of spouses of Irish citizens
 
@@ -654,6 +668,8 @@ where the Minister is of the opinion that, having regard to the number of applic
 > **Editorial notes:**
 >
 > **E23** The section title is taken from the amending section in absence of one included in the amendment.
+>
+> **E24** Previous affecting provision: subss. (3), (4) inserted (1.01.2005) by *Irish Nationality and Citizenship Act 2004* (38/2004), s. 9, S.I. No. 873 of 2004; section substituted as per F-note above.
 
 ### Section 15B. Naturalisation of minors born in State
 
@@ -854,6 +870,8 @@ and, by that date, the application has not been determined under *section 15* or
 > **Editorial notes:**
 >
 > **E26** The section title is taken from the amending section in absence of one included in the amendment.
+>
+> **E27** Previous affecting provision: subs. (1)(b)(i), (ii) amended (13.02.2004) by *Immigration Act 2004* (1/2004), s. 16(1)(a), (b), commenced on enactment; subs. (1) substituted as per F-note above.
 
 ### Section 17. Form of application
 
@@ -870,6 +888,12 @@ and, by that date, the application has not been determined under *section 15* or
 > **Amendments:**
 >
 > **F57** Substituted (2.08.2011) by *Civil Law (Miscellaneous Provisions) Act 2011* (23/2011), s. 33(e), commenced on enactment.
+>
+> **Editorial notes:**
+>
+> **E28** Previous affecting provision: subs. (2) deleted (1.01.2005) by *Irish Nationality and Citizenship Act 2004* (38/2004), s. 12, S.I. No. 873 of 2004; section substituted as per F-note above.
+>
+> **E29** Previous affecting provision: subs. (2) substituted (1.07.1986) by *Irish Nationality and Citizenship Act 1986* (23/1986), s. 6, commenced on enactment; subsection substituted as per E-note above.
 
 ### Section 18. Effect and operation of certificate of naturalisation
 
@@ -1001,9 +1025,9 @@ and, by that date, the application has not been determined under *section 15* or
 
 > **Amendments:**
 >
-> **F58** Inserted (7.04.25) by *Courts, Civil Law, Criminal Law and Superannuation (Miscellaneous Provisions) Act 2024* (30/2024), s.3(b), S.I. No. 121 of 2025.
+> **F58** Inserted (7.04.2025) by *Courts, Civil Law, Criminal Law and Superannuation (Miscellaneous Provisions) Act 2024* (30/2024), s. 3(b), S.I. No. 121 of 2025.
 >
-> **F59** Substituted (30.11.2002) by *Irish Nationality and Citizenship Act 2001* (15/2001), s. 8, S.I. No. 128 of 2002.
+> **F59** Substituted (30.11.2002) by *Irish Nationality and Citizenship Act 2001* (15/2001), s. 8(c), S.I. No. 128 of 2002.
 >
 > **F60** Substituted (2.08.2011) by *Civil Law (Miscellaneous Provisions) Act 2011* (23/2011), s. 33(f), commenced on enactment.
 >
@@ -1046,6 +1070,10 @@ and, by that date, the application has not been determined under *section 15* or
 > **Amendments:**
 >
 > **F65** Substituted (2.08.2011) by *Civil Law (Miscellaneous Provisions) Act 2011* (23/2011), s. 33(i), commenced on enactment.
+>
+> **Editorial notes:**
+>
+> **E31** Previous affecting provision: section amended (30.11.2002) by *Irish Nationality and Citizenship Act 2001* (15/2001), s. 8(d), S.I. No. 128 of 2002; section substituted as per F-note above.
 
 ### Section 24. Loss of citizenship by operation of foreign law under section 21 of Act of 1935
 
