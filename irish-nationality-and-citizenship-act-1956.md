@@ -21,7 +21,6 @@
 > - **Collective citation:** Irish Nationality and Citizenship Acts 1956 to 2024. Once enacted, the Bill would make this the Irish Nationality and Citizenship Acts 1956 to 2026 (Bill s. 11(2)).
 > - **Bill drafting points, applied literally:**
 >   - Bill s. 5(a)(iii) puts "two years" in place of "one year’s" in s. 15A(1)(e). The result, "a period of two years continuous residence", has no apostrophe.
->   - Bill ss. 3(b) and 9(b) quote the text to be replaced with a stray leading space, as “ International Protection Act 2026.”. The space is ignored.
 >   - s. 15(2), which the Bill does not amend, still defines the "conditions for naturalisation" as paras. (a) to (e) of s. 15(1). That range now also covers the new paras. (ba) and (ca)–(cd).
 > - **Editorial corrections to the LRC text:** in s. 19(1E)(a)(iii), the LRC text repeats a fragment of para. (b). It has been removed to match the 2024 Act (30/2024), s. 3(b), as enacted. The heading of s. 4A uses the wording from the LRC arrangement of sections ("Service of notices or documents"). Two footnote markers pointing to the Official Journal, from the International Protection Act 2026, have been left out of ss. 6B(4)(d)(i) and 16A(1)(d)(i). The footnote reads "OJ L, 1348, 22.5.2024" (i.e. OJ L, 2024/1348). Corrections to the LRC annotations: F27 cites s. 6 of the 2004 Act, not s. 5 as in the LRC (s. 5 repeals s. 9; s. 6 substitutes s. 10, as the eISB Legislation Directory confirms). F59 cites s. 8(c) rather than s. 8, and F58's date is given as 7.04.2025, following the eISB Legislation Directory.
 
@@ -47,9 +46,9 @@ BE IT ENACTED BY THE OIREACHTAS AS FOLLOWS:—
 
 <sup>F1</sup>["Act of 2004" means the Immigration Act 2004;]
 
-<sup>F76</sup>[“Act of 2015” means the International Protection Act 2015;]
+<sup>F75</sup>[“Act of 2015” means the International Protection Act 2015;]
 
-<sup>F76</sup>[“Act of 2026” means the International Protection Act 2026;]
+<sup>F75</sup>[“Act of 2026” means the International Protection Act 2026;]
 
 <sup>F2</sup>[…]
 
@@ -67,7 +66,7 @@ at which an applicant makes the declaration and gives the undertaking referred t
 
 “diplomatic officer” means an ambassador extraordinary and plenipotentiary, envoy extraordinary and minister plenipotentiary, chargé d'affaires, counsellor or secretary of embassy or legation, or attaché;
 
-<sup>F76</sup>[“displaced persons” has the same meaning as it has in the Temporary Protection Directive;]
+<sup>F75</sup>[“displaced persons” has the same meaning as it has in the Temporary Protection Directive;]
 
 <sup>F1</sup>["EEA state" means a state, other than a Member State, that is a contracting party to the EEA Agreement;]
 
@@ -99,13 +98,13 @@ at which an applicant makes the declaration and gives the undertaking referred t
 
 “prescribed” means prescribed by regulations made by the Minister;
 
-“public service” when used in relation to the employment of a person, refers to employment in the service of the Government, whether or not in the civil service, or in the service of any public corporation or authority maintained wholly or partly out of public funds or in respect of which a Minister of State is <sup>F75</sup>[responsible;]
+“public service” when used in relation to the employment of a person, refers to employment in the service of the Government, whether or not in the civil service, or in the service of any public corporation or authority maintained wholly or partly out of public funds or in respect of which a Minister of State is <sup>F76</sup>[responsible;]
 
-<sup>F76</sup>[“Regulations of 2015” means the European Communities (Free Movement of Persons) Regulations 2015 (S.I. No. 548 of 2015);]
+<sup>F75</sup>[“Regulations of 2015” means the European Communities (Free Movement of Persons) Regulations 2015 (S.I. No. 548 of 2015);]
 
-<sup>F76</sup>[“temporary protection” means a procedure of exceptional character to provide, in the event of a mass influx or imminent mass influx of displaced persons from third countries who are unable to return to their country of origin, immediate and temporary protection to such persons, in particular if there is also a risk that the asylum system will be unable to process this influx without adverse effects for its efficient operation, in the interests of the persons concerned and other persons requesting protection, in accordance with Article 2(a) of the Temporary Protection Directive;]
+<sup>F75</sup>[“temporary protection” means a procedure of exceptional character to provide, in the event of a mass influx or imminent mass influx of displaced persons from third countries who are unable to return to their country of origin, immediate and temporary protection to such persons, in particular if there is also a risk that the asylum system will be unable to process this influx without adverse effects for its efficient operation, in the interests of the persons concerned and other persons requesting protection, in accordance with Article 2(a) of the Temporary Protection Directive;]
 
-<sup>F76</sup>[“Temporary Protection Directive” means Council Directive 2001/55/EC of 20 July 2001 on minimum standards for giving temporary protection in the event of a mass influx of displaced persons and on measures promoting a balance of efforts between Member States in receiving such persons and bearing the consequences thereof and any other Directive amending or replacing it.]
+<sup>F75</sup>[“Temporary Protection Directive” means Council Directive 2001/55/EC of 20 July 2001 on minimum standards for giving temporary protection in the event of a mass influx of displaced persons and on measures promoting a balance of efforts between Member States in receiving such persons and bearing the consequences thereof and any other Directive amending or replacing it.]
 
 <sup>F1</sup>[(1A) In this Act—
 
@@ -135,9 +134,9 @@ at which an applicant makes the declaration and gives the undertaking referred t
 >
 > **F8** Inserted (2.12.1999) by *Irish Nationality and Citizenship Act 2001* (15/2001), s. 2(d), commenced as per s. 9(3).
 >
-> **F75** Substituted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 2(a), not enacted as of 14 December 2026; to commence on enactment.
+> **F75** Inserted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 2(b), not enacted as of 14 December 2026; to commence on enactment. The Bill’s definition of “Temporary Protection Directive” carries a footnote reference: OJ No. L 212, 7.8.2001, p. 12.
 >
-> **F76** Inserted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 2(b), not enacted as of 14 December 2026; to commence on enactment. The Bill’s definition of “Temporary Protection Directive” carries a footnote reference: OJ No. L 212, 7.8.2001, p. 12.
+> **F76** Substituted by *Irish Nationality and Citizenship (Amendment) Bill 2026* (Bill No. 122 of 2026, as initiated), s. 2(a), not enacted as of 14 December 2026; to commence on enactment.
 >
 > **Modifications (not altering text):**
 >
@@ -595,7 +594,7 @@ shall be deemed to have been born in the island of Ireland for the purposes of t
 
 &emsp;&emsp;<sup>F80</sup>[(*ba*) has a satisfactory immigration history;]
 
-&emsp;&emsp;<sup>F81</sup>[(*c*) has had a period of two years' continuous residence in the State immediately before the date of the application and, during the ten years immediately preceding that period, has had a total residence in the State amounting to six years;]
+&emsp;&emsp;<sup>F81</sup>[(*c*) has had a period of two years’ continuous residence in the State immediately before the date of the application and, during the ten years immediately preceding that period, has had a total residence in the State amounting to six years;]
 
 &emsp;&emsp;<sup>F82</sup>[(*ca*) has sufficient resources available to himself or herself such that he or she is not, and is unlikely to become, an unreasonable burden on the social assistance system of the State;]
 
